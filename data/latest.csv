@@ -1,21 +1,21 @@
 snapshot_date,group,slug,name,en_name,official_ref_price_cny,min_price_cny,min_warranty_price_cny,median_price_cny,discount_vs_official_pct,in_stock_shops,in_stock_offers,url
-2026-12-03,OpenAI / ChatGPT,gpt-plus-topup,ChatGPT Plus 月付直充,ChatGPT Plus (Monthly),145,31.54,,135.08,78.2,97,513,https://aipkgo.com/sku/gpt-plus-topup
-2026-12-03,OpenAI / ChatGPT,gpt-pro-20x,ChatGPT Pro 20X,ChatGPT Pro ($200/mo),1450,82.24,,1169.57,94.3,96,388,https://aipkgo.com/sku/gpt-pro-20x
-2026-12-03,OpenAI / ChatGPT,gpt-team-seat,ChatGPT Team 独立席位,ChatGPT Team Seat,180,6.8,53.56,61,,45,173,https://aipkgo.com/sku/gpt-team-seat
-2026-12-03,OpenAI / ChatGPT,gpt-go,ChatGPT Go 月付,ChatGPT Go (Monthly),36,17.17,,37.95,52.3,55,125,https://aipkgo.com/sku/gpt-go
-2026-12-03,Anthropic Claude,claude-pro,Claude Pro,Claude Pro ($20/mo),145,152.85,2163,316.62,,37,139,https://aipkgo.com/sku/claude-pro
-2026-12-03,Anthropic Claude,claude-5x,Claude Max 5X,Claude Max 5x ($100/mo),725,257.72,872.41,1056.27,64.5,37,129,https://aipkgo.com/sku/claude-5x
-2026-12-03,Anthropic Claude,claude-20x,Claude Max 20X,Claude Max 20x ($200/mo),1450,303.52,,2090,79.1,33,113,https://aipkgo.com/sku/claude-20x
-2026-12-03,Anthropic Claude,claude-team,Claude Team 席位,Claude Team Seat,180,141.63,,1245.63,21.3,10,12,https://aipkgo.com/sku/claude-team
-2026-12-03,AI 编程与搜索,cursor-pro,Cursor Pro,Cursor Pro ($20/mo),145,6.18,,105.06,,9,15,https://aipkgo.com/sku/cursor-pro
-2026-12-03,AI 编程与搜索,cursor-ultra,Cursor Ultra,Cursor Ultra ($200/mo),1450,1088.04,,1242.45,25,8,12,https://aipkgo.com/sku/cursor-ultra
-2026-12-03,AI 编程与搜索,perplexity,Perplexity Pro,Perplexity Pro ($20/mo),145,267.8,,267.8,,1,1,https://aipkgo.com/sku/perplexity
-2026-12-03,AI 编程与搜索,github-copilot,GitHub Copilot Pro,GitHub Copilot Pro ($10/mo),72,,,,,0,0,https://aipkgo.com/sku/github-copilot
-2026-12-03,AI 编程与搜索,kiro-pro,AWS Kiro Pro,AWS Kiro Pro,145,123,,235.31,15.2,18,53,https://aipkgo.com/sku/kiro-pro
-2026-12-03,AI 编程与搜索,poe,Quora Poe 会员,Poe Subscription,145,,,,,0,0,https://aipkgo.com/sku/poe
-2026-12-03,Google Gemini,gemini-pro,Google Gemini Pro,Google AI Pro ($19.99/mo),145,6.7,,45.94,,61,254,https://aipkgo.com/sku/gemini-pro
-2026-12-03,Google Gemini,gemini-ultra,Google AI Ultra,Google AI Ultra ($249.99/mo),1800,327.53,488.22,670.25,81.8,48,208,https://aipkgo.com/sku/gemini-ultra
-2026-12-03,xAI Grok & 音视频,grok-super,xAI SuperGrok 月卡,SuperGrok ($30/mo),215,104.29,,293.55,51.5,44,94,https://aipkgo.com/sku/grok-super
-2026-12-03,xAI Grok & 音视频,grok-super-quarter,xAI SuperGrok 季卡,SuperGrok (Quarterly),645,,,,,0,0,https://aipkgo.com/sku/grok-super-quarter
-2026-12-03,xAI Grok & 音视频,grok-heavy,xAI Grok Heavy 月卡,Grok Heavy ($300/mo),2160,48.93,,1425.7,,42,78,https://aipkgo.com/sku/grok-heavy
-2026-12-03,xAI Grok & 音视频,suno,Suno AI Pro,Suno Pro ($10/mo),72,272.95,,272.95,,1,1,https://aipkgo.com/sku/suno
+2026-12-04,OpenAI / ChatGPT,gpt-plus-topup,ChatGPT Plus 月付直充,ChatGPT Plus (Monthly),145,70.3,,135.45,51.5,99,521,https://aipkgo.com/sku/gpt-plus-topup
+2026-12-04,OpenAI / ChatGPT,gpt-pro-20x,ChatGPT Pro 20X,ChatGPT Pro ($200/mo),1450,305.7,,1175.23,78.9,94,387,https://aipkgo.com/sku/gpt-pro-20x
+2026-12-04,OpenAI / ChatGPT,gpt-team-seat,ChatGPT Team 独立席位,ChatGPT Team Seat,180,8.24,,39.58,,62,365,https://aipkgo.com/sku/gpt-team-seat
+2026-12-04,OpenAI / ChatGPT,gpt-go,ChatGPT Go 月付,ChatGPT Go (Monthly),36,28.37,,37.95,21.2,55,125,https://aipkgo.com/sku/gpt-go
+2026-12-04,Anthropic Claude,claude-pro,Claude Pro,Claude Pro ($20/mo),145,152.85,,309,,37,137,https://aipkgo.com/sku/claude-pro
+2026-12-04,Anthropic Claude,claude-5x,Claude Max 5X,Claude Max 5x ($100/mo),725,781.28,,1071.2,,36,124,https://aipkgo.com/sku/claude-5x
+2026-12-04,Anthropic Claude,claude-20x,Claude Max 20X,Claude Max 20x ($200/mo),1450,1284.93,,2097.2,11.4,32,110,https://aipkgo.com/sku/claude-20x
+2026-12-04,Anthropic Claude,claude-team,Claude Team 席位,Claude Team Seat,180,999.22,,1248.9,,9,11,https://aipkgo.com/sku/claude-team
+2026-12-04,AI 编程与搜索,cursor-pro,Cursor Pro,Cursor Pro ($20/mo),145,62.83,,119.9,56.7,8,13,https://aipkgo.com/sku/cursor-pro
+2026-12-04,AI 编程与搜索,cursor-ultra,Cursor Ultra,Cursor Ultra ($200/mo),1450,1088.04,,1242.45,25,8,12,https://aipkgo.com/sku/cursor-ultra
+2026-12-04,AI 编程与搜索,perplexity,Perplexity Pro,Perplexity Pro ($20/mo),145,267.8,,267.8,,1,1,https://aipkgo.com/sku/perplexity
+2026-12-04,AI 编程与搜索,github-copilot,GitHub Copilot Pro,GitHub Copilot Pro ($10/mo),72,,,,,0,0,https://aipkgo.com/sku/github-copilot
+2026-12-04,AI 编程与搜索,kiro-pro,AWS Kiro Pro,AWS Kiro Pro,145,123,,229.02,15.2,19,54,https://aipkgo.com/sku/kiro-pro
+2026-12-04,AI 编程与搜索,poe,Quora Poe 会员,Poe Subscription,145,,,,,0,0,https://aipkgo.com/sku/poe
+2026-12-04,Google Gemini,gemini-pro,Google Gemini Pro,Google AI Pro ($19.99/mo),145,6.7,19.36,35.84,,54,186,https://aipkgo.com/sku/gemini-pro
+2026-12-04,Google Gemini,gemini-ultra,Google AI Ultra,Google AI Ultra ($249.99/mo),1800,380.07,,709.67,78.9,47,181,https://aipkgo.com/sku/gemini-ultra
+2026-12-04,xAI Grok & 音视频,grok-super,xAI SuperGrok 月卡,SuperGrok ($30/mo),215,104.29,,293.55,51.5,43,93,https://aipkgo.com/sku/grok-super
+2026-12-04,xAI Grok & 音视频,grok-super-quarter,xAI SuperGrok 季卡,SuperGrok (Quarterly),645,,,,,0,0,https://aipkgo.com/sku/grok-super-quarter
+2026-12-04,xAI Grok & 音视频,grok-heavy,xAI Grok Heavy 月卡,Grok Heavy ($300/mo),2160,502.64,,1433.94,76.7,42,76,https://aipkgo.com/sku/grok-heavy
+2026-12-04,xAI Grok & 音视频,suno,Suno AI Pro,Suno Pro ($10/mo),72,272.95,,272.95,,1,1,https://aipkgo.com/sku/suno

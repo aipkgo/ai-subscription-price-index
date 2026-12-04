@@ -1,18 +1,18 @@
 {
-  "snapshotDate": "2026-12-03",
+  "snapshotDate": "2026-12-04",
   "schemaVersion": "1.0",
   "source": "AI比购 (AIPKGO)",
   "siteUrl": "https://aipkgo.com",
   "currency": "CNY",
   "methodology": "所有市场价格均按「源站标价 + 预估支付通道手续费（约 2.5%～3.5%）」折算为人民币真实到手价，已自动过滤教程/引流非标单，仅展示 SKU 级聚合统计，具体实时库存与店铺条款请以主站对应比价页及源站结算页为准。",
-  "generatedAt": "2026-12-03T15:37:18.071Z",
+  "generatedAt": "2026-12-04T03:12:08.586Z",
   "summary": {
     "trackedSkus": 20,
     "inStockTrackedSkus": 17,
     "activeShops": 123,
-    "inStockOffers": 8420,
+    "inStockOffers": 8255,
     "totalActiveSkus": 80,
-    "lastDataUpdatedAt": "2026-12-03T15:37:01.101Z"
+    "lastDataUpdatedAt": "2026-12-04T02:57:29.744Z"
   },
   "items": [
     {
@@ -22,13 +22,13 @@
       "enName": "ChatGPT Plus (Monthly)",
       "officialRefPrice": 145,
       "officialRefNote": "美区官方 $20/月",
-      "minPrice": 31.54,
+      "minPrice": 70.3,
       "minWarrantyPrice": null,
-      "medianPrice": 135.08,
-      "discountVsOfficialPct": 78.2,
-      "inStockShops": 97,
-      "inStockOffers": 513,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "medianPrice": 135.45,
+      "discountVsOfficialPct": 51.5,
+      "inStockShops": 99,
+      "inStockOffers": 521,
+      "updatedAt": "2026-12-04T02:57:16.098Z",
       "url": "https://aipkgo.com/sku/gpt-plus-topup"
     },
     {
@@ -38,13 +38,13 @@
       "enName": "ChatGPT Pro ($200/mo)",
       "officialRefPrice": 1450,
       "officialRefNote": "官方 $200/月",
-      "minPrice": 82.24,
+      "minPrice": 305.7,
       "minWarrantyPrice": null,
-      "medianPrice": 1169.57,
-      "discountVsOfficialPct": 94.3,
-      "inStockShops": 96,
-      "inStockOffers": 388,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "medianPrice": 1175.23,
+      "discountVsOfficialPct": 78.9,
+      "inStockShops": 94,
+      "inStockOffers": 387,
+      "updatedAt": "2026-12-04T02:57:16.098Z",
       "url": "https://aipkgo.com/sku/gpt-pro-20x"
     },
     {
@@ -54,13 +54,13 @@
       "enName": "ChatGPT Team Seat",
       "officialRefPrice": 180,
       "officialRefNote": "官方 Team $25/席",
-      "minPrice": 6.8,
-      "minWarrantyPrice": 53.56,
-      "medianPrice": 61,
+      "minPrice": 8.24,
+      "minWarrantyPrice": null,
+      "medianPrice": 39.58,
       "discountVsOfficialPct": null,
-      "inStockShops": 45,
-      "inStockOffers": 173,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "inStockShops": 62,
+      "inStockOffers": 365,
+      "updatedAt": "2026-12-04T02:57:16.098Z",
       "url": "https://aipkgo.com/sku/gpt-team-seat"
     },
     {
@@ -70,13 +70,13 @@
       "enName": "ChatGPT Go (Monthly)",
       "officialRefPrice": 36,
       "officialRefNote": "官方低价 Go 月付档",
-      "minPrice": 17.17,
+      "minPrice": 28.37,
       "minWarrantyPrice": null,
       "medianPrice": 37.95,
-      "discountVsOfficialPct": 52.3,
+      "discountVsOfficialPct": 21.2,
       "inStockShops": 55,
       "inStockOffers": 125,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "updatedAt": "2026-12-04T02:57:16.098Z",
       "url": "https://aipkgo.com/sku/gpt-go"
     },
     {
@@ -87,12 +87,12 @@
       "officialRefPrice": 145,
       "officialRefNote": "官方 $20/月",
       "minPrice": 152.85,
-      "minWarrantyPrice": 2163,
-      "medianPrice": 316.62,
+      "minWarrantyPrice": null,
+      "medianPrice": 309,
       "discountVsOfficialPct": null,
       "inStockShops": 37,
-      "inStockOffers": 139,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "inStockOffers": 137,
+      "updatedAt": "2026-12-04T02:57:29.744Z",
       "url": "https://aipkgo.com/sku/claude-pro"
     },
     {
@@ -102,13 +102,13 @@
       "enName": "Claude Max 5x ($100/mo)",
       "officialRefPrice": 725,
       "officialRefNote": "官方 Max $100/月",
-      "minPrice": 257.72,
-      "minWarrantyPrice": 872.41,
-      "medianPrice": 1056.27,
-      "discountVsOfficialPct": 64.5,
-      "inStockShops": 37,
-      "inStockOffers": 129,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "minPrice": 781.28,
+      "minWarrantyPrice": null,
+      "medianPrice": 1071.2,
+      "discountVsOfficialPct": null,
+      "inStockShops": 36,
+      "inStockOffers": 124,
+      "updatedAt": "2026-12-04T02:57:29.744Z",
       "url": "https://aipkgo.com/sku/claude-5x"
     },
     {
@@ -118,13 +118,13 @@
       "enName": "Claude Max 20x ($200/mo)",
       "officialRefPrice": 1450,
       "officialRefNote": "官方 Max $200/月",
-      "minPrice": 303.52,
+      "minPrice": 1284.93,
       "minWarrantyPrice": null,
-      "medianPrice": 2090,
-      "discountVsOfficialPct": 79.1,
-      "inStockShops": 33,
-      "inStockOffers": 113,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "medianPrice": 2097.2,
+      "discountVsOfficialPct": 11.4,
+      "inStockShops": 32,
+      "inStockOffers": 110,
+      "updatedAt": "2026-12-04T02:57:29.744Z",
       "url": "https://aipkgo.com/sku/claude-20x"
     },
     {
@@ -134,13 +134,13 @@
       "enName": "Claude Team Seat",
       "officialRefPrice": 180,
       "officialRefNote": "官方 Team $25/席",
-      "minPrice": 141.63,
+      "minPrice": 999.22,
       "minWarrantyPrice": null,
-      "medianPrice": 1245.63,
-      "discountVsOfficialPct": 21.3,
-      "inStockShops": 10,
-      "inStockOffers": 12,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "medianPrice": 1248.9,
+      "discountVsOfficialPct": null,
+      "inStockShops": 9,
+      "inStockOffers": 11,
+      "updatedAt": "2026-12-04T02:55:46.732Z",
       "url": "https://aipkgo.com/sku/claude-team"
     },
     {
@@ -150,13 +150,13 @@
       "enName": "Cursor Pro ($20/mo)",
       "officialRefPrice": 145,
       "officialRefNote": "官方 $20/月",
-      "minPrice": 6.18,
+      "minPrice": 62.83,
       "minWarrantyPrice": null,
-      "medianPrice": 105.06,
-      "discountVsOfficialPct": null,
-      "inStockShops": 9,
-      "inStockOffers": 15,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "medianPrice": 119.9,
+      "discountVsOfficialPct": 56.7,
+      "inStockShops": 8,
+      "inStockOffers": 13,
+      "updatedAt": "2026-12-04T02:55:46.732Z",
       "url": "https://aipkgo.com/sku/cursor-pro"
     },
     {
@@ -172,7 +172,7 @@
       "discountVsOfficialPct": 25,
       "inStockShops": 8,
       "inStockOffers": 12,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "updatedAt": "2026-12-04T02:55:46.732Z",
       "url": "https://aipkgo.com/sku/cursor-ultra"
     },
     {
@@ -188,7 +188,7 @@
       "discountVsOfficialPct": null,
       "inStockShops": 1,
       "inStockOffers": 1,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "updatedAt": "2026-12-04T02:32:50.349Z",
       "url": "https://aipkgo.com/sku/perplexity"
     },
     {
@@ -204,7 +204,7 @@
       "discountVsOfficialPct": null,
       "inStockShops": 0,
       "inStockOffers": 0,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "updatedAt": "2026-12-04T02:36:36.484Z",
       "url": "https://aipkgo.com/sku/github-copilot"
     },
     {
@@ -216,11 +216,11 @@
       "officialRefNote": "AWS Kiro Pro 订阅",
       "minPrice": 123,
       "minWarrantyPrice": null,
-      "medianPrice": 235.31,
+      "medianPrice": 229.02,
       "discountVsOfficialPct": 15.2,
-      "inStockShops": 18,
-      "inStockOffers": 53,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "inStockShops": 19,
+      "inStockOffers": 54,
+      "updatedAt": "2026-12-04T02:56:42.716Z",
       "url": "https://aipkgo.com/sku/kiro-pro"
     },
     {
@@ -236,7 +236,7 @@
       "discountVsOfficialPct": null,
       "inStockShops": 0,
       "inStockOffers": 0,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "updatedAt": "2026-12-03T20:00:59.748Z",
       "url": "https://aipkgo.com/sku/poe"
     },
     {
@@ -247,12 +247,12 @@
       "officialRefPrice": 145,
       "officialRefNote": "官方 $19.99/月",
       "minPrice": 6.7,
-      "minWarrantyPrice": null,
-      "medianPrice": 45.94,
+      "minWarrantyPrice": 19.36,
+      "medianPrice": 35.84,
       "discountVsOfficialPct": null,
-      "inStockShops": 61,
-      "inStockOffers": 254,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "inStockShops": 54,
+      "inStockOffers": 186,
+      "updatedAt": "2026-12-04T02:57:16.098Z",
       "url": "https://aipkgo.com/sku/gemini-pro"
     },
     {
@@ -262,13 +262,13 @@
       "enName": "Google AI Ultra ($249.99/mo)",
       "officialRefPrice": 1800,
       "officialRefNote": "官方 $249.99/月",
-      "minPrice": 327.53,
-      "minWarrantyPrice": 488.22,
-      "medianPrice": 670.25,
-      "discountVsOfficialPct": 81.8,
-      "inStockShops": 48,
-      "inStockOffers": 208,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "minPrice": 380.07,
+      "minWarrantyPrice": null,
+      "medianPrice": 709.67,
+      "discountVsOfficialPct": 78.9,
+      "inStockShops": 47,
+      "inStockOffers": 181,
+      "updatedAt": "2026-12-04T02:56:59.975Z",
       "url": "https://aipkgo.com/sku/gemini-ultra"
     },
     {
@@ -282,9 +282,9 @@
       "minWarrantyPrice": null,
       "medianPrice": 293.55,
       "discountVsOfficialPct": 51.5,
-      "inStockShops": 44,
-      "inStockOffers": 94,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "inStockShops": 43,
+      "inStockOffers": 93,
+      "updatedAt": "2026-12-04T02:57:16.098Z",
       "url": "https://aipkgo.com/sku/grok-super"
     },
     {
@@ -300,7 +300,7 @@
       "discountVsOfficialPct": null,
       "inStockShops": 0,
       "inStockOffers": 0,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "updatedAt": "2026-12-04T02:50:35.312Z",
       "url": "https://aipkgo.com/sku/grok-super-quarter"
     },
     {
@@ -310,13 +310,13 @@
       "enName": "Grok Heavy ($300/mo)",
       "officialRefPrice": 2160,
       "officialRefNote": "官方 $300/月",
-      "minPrice": 48.93,
+      "minPrice": 502.64,
       "minWarrantyPrice": null,
-      "medianPrice": 1425.7,
-      "discountVsOfficialPct": null,
+      "medianPrice": 1433.94,
+      "discountVsOfficialPct": 76.7,
       "inStockShops": 42,
-      "inStockOffers": 78,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "inStockOffers": 76,
+      "updatedAt": "2026-12-04T02:57:16.098Z",
       "url": "https://aipkgo.com/sku/grok-heavy"
     },
     {
@@ -332,7 +332,7 @@
       "discountVsOfficialPct": null,
       "inStockShops": 1,
       "inStockOffers": 1,
-      "updatedAt": "2026-12-03T15:37:01.101Z",
+      "updatedAt": "2026-12-04T02:35:56.875Z",
       "url": "https://aipkgo.com/sku/suno"
     }
   ],

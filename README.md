@@ -4,35 +4,35 @@
 
 🔗 **实时全网比价与各店库存查询**：[**AI比购 · AIPKGO 官网 (aipkgo.com)**](https://aipkgo.com/) · [今日降价与补货异动](https://aipkgo.com/changes) · [店铺健康档案](https://aipkgo.com/shops) · [AI 订阅避坑指南](https://aipkgo.com/guides/ai-card-shop-anti-scam)
 
-**最新快照日期**：`2026-12-03` ｜ **行情更新时间**：`2026-12-03 23:37 (UTC+8)` ｜ **监测活跃渠道**：`123` 家 ｜ **全站实时在售报价**：`8420` 条（覆盖 `80` 个标准规格）
+**最新快照日期**：`2026-12-04` ｜ **行情更新时间**：`2026-12-04 10:57 (UTC+8)` ｜ **监测活跃渠道**：`123` 家 ｜ **全站实时在售报价**：`8255` 条（覆盖 `80` 个标准规格）
 
 ---
 
-## 一、主流 AI 订阅每日行情总表（2026-12-03）
+## 一、主流 AI 订阅每日行情总表（2026-12-04）
 
 下表所有市场价格均为**含预估支付通道手续费（约 2.5%～3.5%）的真实到手价**，已自动过滤 1 元教程单与引流非标单，按 SKU 维度聚合统计。
 
 | 品类 | 订阅规格 (Plan) | 官方参考价 | 市场最低到手价 | 含质保最低价 | 行情中位价 | 较官价参考 | 在售渠道 | 实时多店比价 |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| OpenAI / ChatGPT | **ChatGPT Plus 月付直充**<br><sub>ChatGPT Plus (Monthly)</sub> | ¥145<br><sub>美区官方 $20/月</sub> | **¥31.54** | — | ¥135.08 | 约省 78.2% | 97 家 / 513 条 | [ChatGPT Plus 月付直充比价 →](https://aipkgo.com/sku/gpt-plus-topup) |
-| OpenAI / ChatGPT | **ChatGPT Pro 20X**<br><sub>ChatGPT Pro ($200/mo)</sub> | ¥1450<br><sub>官方 $200/月</sub> | **¥82.24** | — | ¥1169.57 | 约省 94.3% | 96 家 / 388 条 | [ChatGPT Pro 20X比价 →](https://aipkgo.com/sku/gpt-pro-20x) |
-| OpenAI / ChatGPT | **ChatGPT Team 独立席位**<br><sub>ChatGPT Team Seat</sub> | ¥180<br><sub>官方 Team $25/席</sub> | **¥6.8** | ¥53.56 | ¥61 | — | 45 家 / 173 条 | [ChatGPT Team 独立席位比价 →](https://aipkgo.com/sku/gpt-team-seat) |
-| OpenAI / ChatGPT | **ChatGPT Go 月付**<br><sub>ChatGPT Go (Monthly)</sub> | ¥36<br><sub>官方低价 Go 月付档</sub> | **¥17.17** | — | ¥37.95 | 约省 52.3% | 55 家 / 125 条 | [ChatGPT Go 月付比价 →](https://aipkgo.com/sku/gpt-go) |
-| Anthropic Claude | **Claude Pro**<br><sub>Claude Pro ($20/mo)</sub> | ¥145<br><sub>官方 $20/月</sub> | **¥152.85** | ¥2163 | ¥316.62 | — | 37 家 / 139 条 | [Claude Pro比价 →](https://aipkgo.com/sku/claude-pro) |
-| Anthropic Claude | **Claude Max 5X**<br><sub>Claude Max 5x ($100/mo)</sub> | ¥725<br><sub>官方 Max $100/月</sub> | **¥257.72** | ¥872.41 | ¥1056.27 | 约省 64.5% | 37 家 / 129 条 | [Claude Max 5X比价 →](https://aipkgo.com/sku/claude-5x) |
-| Anthropic Claude | **Claude Max 20X**<br><sub>Claude Max 20x ($200/mo)</sub> | ¥1450<br><sub>官方 Max $200/月</sub> | **¥303.52** | — | ¥2090 | 约省 79.1% | 33 家 / 113 条 | [Claude Max 20X比价 →](https://aipkgo.com/sku/claude-20x) |
-| Anthropic Claude | **Claude Team 席位**<br><sub>Claude Team Seat</sub> | ¥180<br><sub>官方 Team $25/席</sub> | **¥141.63** | — | ¥1245.63 | 约省 21.3% | 10 家 / 12 条 | [Claude Team 席位比价 →](https://aipkgo.com/sku/claude-team) |
-| AI 编程与搜索 | **Cursor Pro**<br><sub>Cursor Pro ($20/mo)</sub> | ¥145<br><sub>官方 $20/月</sub> | **¥6.18** | — | ¥105.06 | — | 9 家 / 15 条 | [Cursor Pro比价 →](https://aipkgo.com/sku/cursor-pro) |
+| OpenAI / ChatGPT | **ChatGPT Plus 月付直充**<br><sub>ChatGPT Plus (Monthly)</sub> | ¥145<br><sub>美区官方 $20/月</sub> | **¥70.3** | — | ¥135.45 | 约省 51.5% | 99 家 / 521 条 | [ChatGPT Plus 月付直充比价 →](https://aipkgo.com/sku/gpt-plus-topup) |
+| OpenAI / ChatGPT | **ChatGPT Pro 20X**<br><sub>ChatGPT Pro ($200/mo)</sub> | ¥1450<br><sub>官方 $200/月</sub> | **¥305.7** | — | ¥1175.23 | 约省 78.9% | 94 家 / 387 条 | [ChatGPT Pro 20X比价 →](https://aipkgo.com/sku/gpt-pro-20x) |
+| OpenAI / ChatGPT | **ChatGPT Team 独立席位**<br><sub>ChatGPT Team Seat</sub> | ¥180<br><sub>官方 Team $25/席</sub> | **¥8.24** | — | ¥39.58 | — | 62 家 / 365 条 | [ChatGPT Team 独立席位比价 →](https://aipkgo.com/sku/gpt-team-seat) |
+| OpenAI / ChatGPT | **ChatGPT Go 月付**<br><sub>ChatGPT Go (Monthly)</sub> | ¥36<br><sub>官方低价 Go 月付档</sub> | **¥28.37** | — | ¥37.95 | 约省 21.2% | 55 家 / 125 条 | [ChatGPT Go 月付比价 →](https://aipkgo.com/sku/gpt-go) |
+| Anthropic Claude | **Claude Pro**<br><sub>Claude Pro ($20/mo)</sub> | ¥145<br><sub>官方 $20/月</sub> | **¥152.85** | — | ¥309 | — | 37 家 / 137 条 | [Claude Pro比价 →](https://aipkgo.com/sku/claude-pro) |
+| Anthropic Claude | **Claude Max 5X**<br><sub>Claude Max 5x ($100/mo)</sub> | ¥725<br><sub>官方 Max $100/月</sub> | **¥781.28** | — | ¥1071.2 | — | 36 家 / 124 条 | [Claude Max 5X比价 →](https://aipkgo.com/sku/claude-5x) |
+| Anthropic Claude | **Claude Max 20X**<br><sub>Claude Max 20x ($200/mo)</sub> | ¥1450<br><sub>官方 Max $200/月</sub> | **¥1284.93** | — | ¥2097.2 | 约省 11.4% | 32 家 / 110 条 | [Claude Max 20X比价 →](https://aipkgo.com/sku/claude-20x) |
+| Anthropic Claude | **Claude Team 席位**<br><sub>Claude Team Seat</sub> | ¥180<br><sub>官方 Team $25/席</sub> | **¥999.22** | — | ¥1248.9 | — | 9 家 / 11 条 | [Claude Team 席位比价 →](https://aipkgo.com/sku/claude-team) |
+| AI 编程与搜索 | **Cursor Pro**<br><sub>Cursor Pro ($20/mo)</sub> | ¥145<br><sub>官方 $20/月</sub> | **¥62.83** | — | ¥119.9 | 约省 56.7% | 8 家 / 13 条 | [Cursor Pro比价 →](https://aipkgo.com/sku/cursor-pro) |
 | AI 编程与搜索 | **Cursor Ultra**<br><sub>Cursor Ultra ($200/mo)</sub> | ¥1450<br><sub>官方 $200/月</sub> | **¥1088.04** | — | ¥1242.45 | 约省 25% | 8 家 / 12 条 | [Cursor Ultra比价 →](https://aipkgo.com/sku/cursor-ultra) |
 | AI 编程与搜索 | **Perplexity Pro**<br><sub>Perplexity Pro ($20/mo)</sub> | ¥145<br><sub>官方 $20/月 Pro 订阅</sub> | **¥267.8** | — | ¥267.8 | — | 1 家 / 1 条 | [Perplexity Pro比价 →](https://aipkgo.com/sku/perplexity) |
 | AI 编程与搜索 | **GitHub Copilot Pro**<br><sub>GitHub Copilot Pro ($10/mo)</sub> | ¥72<br><sub>官方 $10/月</sub> | 暂无库存 | — | — | — | 0 家 | [GitHub Copilot Pro比价 →](https://aipkgo.com/sku/github-copilot) |
-| AI 编程与搜索 | **AWS Kiro Pro**<br><sub>AWS Kiro Pro</sub> | ¥145<br><sub>AWS Kiro Pro 订阅</sub> | **¥123** | — | ¥235.31 | 约省 15.2% | 18 家 / 53 条 | [AWS Kiro Pro比价 →](https://aipkgo.com/sku/kiro-pro) |
+| AI 编程与搜索 | **AWS Kiro Pro**<br><sub>AWS Kiro Pro</sub> | ¥145<br><sub>AWS Kiro Pro 订阅</sub> | **¥123** | — | ¥229.02 | 约省 15.2% | 19 家 / 54 条 | [AWS Kiro Pro比价 →](https://aipkgo.com/sku/kiro-pro) |
 | AI 编程与搜索 | **Quora Poe 会员**<br><sub>Poe Subscription</sub> | ¥145<br><sub>官方 $19.99/月</sub> | 暂无库存 | — | — | — | 0 家 | [Quora Poe 会员比价 →](https://aipkgo.com/sku/poe) |
-| Google Gemini | **Google Gemini Pro**<br><sub>Google AI Pro ($19.99/mo)</sub> | ¥145<br><sub>官方 $19.99/月</sub> | **¥6.7** | — | ¥45.94 | — | 61 家 / 254 条 | [Google Gemini Pro比价 →](https://aipkgo.com/sku/gemini-pro) |
-| Google Gemini | **Google AI Ultra**<br><sub>Google AI Ultra ($249.99/mo)</sub> | ¥1800<br><sub>官方 $249.99/月</sub> | **¥327.53** | ¥488.22 | ¥670.25 | 约省 81.8% | 48 家 / 208 条 | [Google AI Ultra比价 →](https://aipkgo.com/sku/gemini-ultra) |
-| xAI Grok & 音视频 | **xAI SuperGrok 月卡**<br><sub>SuperGrok ($30/mo)</sub> | ¥215<br><sub>官方 $30/月</sub> | **¥104.29** | — | ¥293.55 | 约省 51.5% | 44 家 / 94 条 | [xAI SuperGrok 月卡比价 →](https://aipkgo.com/sku/grok-super) |
+| Google Gemini | **Google Gemini Pro**<br><sub>Google AI Pro ($19.99/mo)</sub> | ¥145<br><sub>官方 $19.99/月</sub> | **¥6.7** | ¥19.36 | ¥35.84 | — | 54 家 / 186 条 | [Google Gemini Pro比价 →](https://aipkgo.com/sku/gemini-pro) |
+| Google Gemini | **Google AI Ultra**<br><sub>Google AI Ultra ($249.99/mo)</sub> | ¥1800<br><sub>官方 $249.99/月</sub> | **¥380.07** | — | ¥709.67 | 约省 78.9% | 47 家 / 181 条 | [Google AI Ultra比价 →](https://aipkgo.com/sku/gemini-ultra) |
+| xAI Grok & 音视频 | **xAI SuperGrok 月卡**<br><sub>SuperGrok ($30/mo)</sub> | ¥215<br><sub>官方 $30/月</sub> | **¥104.29** | — | ¥293.55 | 约省 51.5% | 43 家 / 93 条 | [xAI SuperGrok 月卡比价 →](https://aipkgo.com/sku/grok-super) |
 | xAI Grok & 音视频 | **xAI SuperGrok 季卡**<br><sub>SuperGrok (Quarterly)</sub> | ¥645<br><sub>Super Grok 季度订阅</sub> | 暂无库存 | — | — | — | 0 家 | [xAI SuperGrok 季卡比价 →](https://aipkgo.com/sku/grok-super-quarter) |
-| xAI Grok & 音视频 | **xAI Grok Heavy 月卡**<br><sub>Grok Heavy ($300/mo)</sub> | ¥2160<br><sub>官方 $300/月</sub> | **¥48.93** | — | ¥1425.7 | — | 42 家 / 78 条 | [xAI Grok Heavy 月卡比价 →](https://aipkgo.com/sku/grok-heavy) |
+| xAI Grok & 音视频 | **xAI Grok Heavy 月卡**<br><sub>Grok Heavy ($300/mo)</sub> | ¥2160<br><sub>官方 $300/月</sub> | **¥502.64** | — | ¥1433.94 | 约省 76.7% | 42 家 / 76 条 | [xAI Grok Heavy 月卡比价 →](https://aipkgo.com/sku/grok-heavy) |
 | xAI Grok & 音视频 | **Suno AI Pro**<br><sub>Suno Pro ($10/mo)</sub> | ¥72<br><sub>官方 $10/月 Pro 档</sub> | **¥272.95** | — | ¥272.95 | — | 1 家 / 1 条 | [Suno AI Pro比价 →](https://aipkgo.com/sku/suno) |
 
 > 💡 **为什么只看总表还不够？** 本仓库仅沉淀每日宏观聚合行情，不展示具体渠道名称与实时库存变化。需要查看**此刻哪家渠道有货、店铺 7 天抓通稳定率、质保条款筛选以及 3 家并排对比**，请点击上方任意规格链接或直接访问 [**AIPKGO 实时比价页**](https://aipkgo.com/)。
