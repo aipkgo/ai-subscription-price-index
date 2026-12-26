@@ -4,35 +4,35 @@
 
 🔗 **实时全网比价与各店库存查询**：[**AI比购 · AIPKGO 官网 (aipkgo.com)**](https://aipkgo.com/) · [今日降价与补货异动](https://aipkgo.com/changes) · [店铺健康档案](https://aipkgo.com/shops) · [AI 订阅避坑指南](https://aipkgo.com/guides/ai-card-shop-anti-scam)
 
-**最新快照日期**：`2026-12-25` ｜ **行情更新时间**：`2026-12-25 10:11 (UTC+8)` ｜ **监测活跃渠道**：`734` 家 ｜ **全站实时在售报价**：`48728` 条（覆盖 `87` 个标准规格）
+**最新快照日期**：`2026-12-26` ｜ **行情更新时间**：`2026-12-26 10:11 (UTC+8)` ｜ **监测活跃渠道**：`733` 家 ｜ **全站实时在售报价**：`51437` 条（覆盖 `87` 个标准规格）
 
 ---
 
-## 一、主流 AI 订阅每日行情总表（2026-12-25）
+## 一、主流 AI 订阅每日行情总表（2026-12-26）
 
 下表所有市场价格均为**含预估支付通道手续费（约 2.5%～3.5%）的真实到手价**，已自动过滤 1 元教程单与引流非标单，按 SKU 维度聚合统计。
 
 | 品类 | 订阅规格 (Plan) | 官方参考价 | 市场最低到手价 | 含质保最低价 | 行情中位价 | 较官价参考 | 在售渠道 | 实时多店比价 |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| OpenAI / ChatGPT | **ChatGPT Plus 月付直充**<br><sub>ChatGPT Plus (Monthly)</sub> | ¥145<br><sub>美区官方 $20/月</sub> | **¥108** | — | ¥134.4 | 约省 25.5% | 562 家 / 4527 条 | [ChatGPT Plus 月付直充比价 →](https://aipkgo.com/sku/gpt-plus-topup) |
-| OpenAI / ChatGPT | **ChatGPT Pro 20X**<br><sub>ChatGPT Pro ($200/mo)</sub> | ¥1450<br><sub>官方 $200/月（20X档）</sub> | **¥720.49** | — | ¥1203.56 | 约省 50.3% | 483 家 / 3321 条 | [ChatGPT Pro 20X比价 →](https://aipkgo.com/sku/gpt-pro-20x) |
-| OpenAI / ChatGPT | **ChatGPT Team 独立席位**<br><sub>ChatGPT Team Seat</sub> | ¥180<br><sub>官方 Team $25/席</sub> | **¥7.09** | — | ¥119.5 | — | 48 家 / 154 条 | [ChatGPT Team 独立席位比价 →](https://aipkgo.com/sku/gpt-team-seat) |
-| OpenAI / ChatGPT | **ChatGPT Go 月付**<br><sub>ChatGPT Go (Monthly)</sub> | ¥36<br><sub>官方低价 Go 月付档</sub> | **¥27.75** | — | ¥39.66 | 约省 22.9% | 223 家 / 924 条 | [ChatGPT Go 月付比价 →](https://aipkgo.com/sku/gpt-go) |
-| Anthropic Claude | **Claude Pro**<br><sub>Claude Pro ($20/mo)</sub> | ¥145<br><sub>官方 $20/月</sub> | **¥139.79** | — | ¥308.44 | 约省 3.6% | 149 家 / 758 条 | [Claude Pro比价 →](https://aipkgo.com/sku/claude-pro) |
-| Anthropic Claude | **Claude Max 5X**<br><sub>Claude Max 5x ($100/mo)</sub> | ¥725<br><sub>官方 Max $100/月</sub> | **¥504.7** | — | ¥1076.35 | 约省 30.4% | 163 家 / 627 条 | [Claude Max 5X比价 →](https://aipkgo.com/sku/claude-5x) |
-| Anthropic Claude | **Claude Max 20X**<br><sub>Claude Max 20x ($200/mo)</sub> | ¥1450<br><sub>官方 Max $200/月（含 Ultra）</sub> | **¥824** | — | ¥2211.9 | 约省 43.2% | 160 家 / 637 条 | [Claude Max 20X比价 →](https://aipkgo.com/sku/claude-20x) |
-| Anthropic Claude | **Claude Team 席位**<br><sub>Claude Team Seat</sub> | ¥180<br><sub>官方 Team $25/席</sub> | **¥1030** | — | ¥1318.71 | — | 49 家 / 110 条 | [Claude Team 席位比价 →](https://aipkgo.com/sku/claude-team) |
-| AI 编程与搜索 | **Cursor Pro**<br><sub>Cursor Pro ($20/mo)</sub> | ¥145<br><sub>官方 $20/月</sub> | **¥500.58** | — | ¥509.85 | — | 5 家 / 5 条 | [Cursor Pro比价 →](https://aipkgo.com/sku/cursor-pro) |
-| AI 编程与搜索 | **Cursor Ultra**<br><sub>Cursor Ultra ($200/mo)</sub> | ¥1450<br><sub>官方 $200/月</sub> | **¥905.37** | — | ¥1243 | 约省 37.6% | 38 家 / 55 条 | [Cursor Ultra比价 →](https://aipkgo.com/sku/cursor-ultra) |
-| AI 编程与搜索 | **Perplexity Pro**<br><sub>Perplexity Pro ($20/mo)</sub> | ¥145<br><sub>官方 $20/月 Pro 订阅</sub> | **¥189.52** | — | ¥523.96 | — | 4 家 / 4 条 | [Perplexity Pro比价 →](https://aipkgo.com/sku/perplexity) |
-| AI 编程与搜索 | **GitHub Copilot Pro**<br><sub>GitHub Copilot Pro ($10/mo)</sub> | ¥72<br><sub>官方 $10/月</sub> | **¥88.58** | — | ¥577.83 | — | 10 家 / 16 条 | [GitHub Copilot Pro比价 →](https://aipkgo.com/sku/github-copilot) |
-| AI 编程与搜索 | **AWS Kiro Pro**<br><sub>AWS Kiro Pro</sub> | ¥145<br><sub>AWS Kiro Pro 订阅</sub> | **¥72.1** | — | ¥260.59 | 约省 50.3% | 47 家 / 194 条 | [AWS Kiro Pro比价 →](https://aipkgo.com/sku/kiro-pro) |
+| OpenAI / ChatGPT | **ChatGPT Plus 月付直充**<br><sub>ChatGPT Plus (Monthly)</sub> | ¥145<br><sub>美区官方 $20/月</sub> | **¥83.43** | — | ¥135.08 | 约省 42.5% | 565 家 / 4825 条 | [ChatGPT Plus 月付直充比价 →](https://aipkgo.com/sku/gpt-plus-topup) |
+| OpenAI / ChatGPT | **ChatGPT Pro 20X**<br><sub>ChatGPT Pro ($200/mo)</sub> | ¥1450<br><sub>官方 $200/月（20X档）</sub> | **¥515** | — | ¥1211.64 | 约省 64.5% | 484 家 / 3542 条 | [ChatGPT Pro 20X比价 →](https://aipkgo.com/sku/gpt-pro-20x) |
+| OpenAI / ChatGPT | **ChatGPT Team 独立席位**<br><sub>ChatGPT Team Seat</sub> | ¥180<br><sub>官方 Team $25/席</sub> | **¥6.05** | — | ¥115.36 | — | 54 家 / 180 条 | [ChatGPT Team 独立席位比价 →](https://aipkgo.com/sku/gpt-team-seat) |
+| OpenAI / ChatGPT | **ChatGPT Go 月付**<br><sub>ChatGPT Go (Monthly)</sub> | ¥36<br><sub>官方低价 Go 月付档</sub> | **¥28.78** | — | ¥39.58 | 约省 20.1% | 224 家 / 993 条 | [ChatGPT Go 月付比价 →](https://aipkgo.com/sku/gpt-go) |
+| Anthropic Claude | **Claude Pro**<br><sub>Claude Pro ($20/mo)</sub> | ¥145<br><sub>官方 $20/月</sub> | **¥139.79** | — | ¥313.52 | 约省 3.6% | 151 家 / 798 条 | [Claude Pro比价 →](https://aipkgo.com/sku/claude-pro) |
+| Anthropic Claude | **Claude Max 5X**<br><sub>Claude Max 5x ($100/mo)</sub> | ¥725<br><sub>官方 Max $100/月</sub> | **¥504.7** | — | ¥1076.35 | 约省 30.4% | 160 家 / 629 条 | [Claude Max 5X比价 →](https://aipkgo.com/sku/claude-5x) |
+| Anthropic Claude | **Claude Max 20X**<br><sub>Claude Max 20x ($200/mo)</sub> | ¥1450<br><sub>官方 Max $200/月（含 Ultra）</sub> | **¥824** | — | ¥2217.08 | 约省 43.2% | 159 家 / 655 条 | [Claude Max 20X比价 →](https://aipkgo.com/sku/claude-20x) |
+| Anthropic Claude | **Claude Team 席位**<br><sub>Claude Team Seat</sub> | ¥180<br><sub>官方 Team $25/席</sub> | **¥160.94** | — | ¥1300.48 | 约省 10.6% | 50 家 / 117 条 | [Claude Team 席位比价 →](https://aipkgo.com/sku/claude-team) |
+| AI 编程与搜索 | **Cursor Pro**<br><sub>Cursor Pro ($20/mo)</sub> | ¥145<br><sub>官方 $20/月</sub> | **¥70.29** | — | ¥72.46 | 约省 51.5% | 2 家 / 2 条 | [Cursor Pro比价 →](https://aipkgo.com/sku/cursor-pro) |
+| AI 编程与搜索 | **Cursor Ultra**<br><sub>Cursor Ultra ($200/mo)</sub> | ¥1450<br><sub>官方 $200/月</sub> | **¥905.37** | — | ¥1243 | 约省 37.6% | 39 家 / 52 条 | [Cursor Ultra比价 →](https://aipkgo.com/sku/cursor-ultra) |
+| AI 编程与搜索 | **Perplexity Pro**<br><sub>Perplexity Pro ($20/mo)</sub> | ¥145<br><sub>官方 $20/月 Pro 订阅</sub> | **¥157.06** | — | ¥351.74 | — | 10 家 / 12 条 | [Perplexity Pro比价 →](https://aipkgo.com/sku/perplexity) |
+| AI 编程与搜索 | **GitHub Copilot Pro**<br><sub>GitHub Copilot Pro ($10/mo)</sub> | ¥72<br><sub>官方 $10/月</sub> | **¥5.15** | — | ¥852.8 | 约省 92.8% | 10 家 / 44 条 | [GitHub Copilot Pro比价 →](https://aipkgo.com/sku/github-copilot) |
+| AI 编程与搜索 | **AWS Kiro Pro**<br><sub>AWS Kiro Pro</sub> | ¥145<br><sub>AWS Kiro Pro 订阅</sub> | **¥72.1** | — | ¥254.93 | 约省 50.3% | 60 家 / 229 条 | [AWS Kiro Pro比价 →](https://aipkgo.com/sku/kiro-pro) |
 | AI 编程与搜索 | **Quora Poe 会员**<br><sub>Poe Subscription</sub> | ¥145<br><sub>官方 $19.99/月</sub> | 暂无库存 | — | — | — | 0 家 | [Quora Poe 会员比价 →](https://aipkgo.com/sku/poe) |
-| Google Gemini | **Google Gemini Pro**<br><sub>Google AI Pro ($19.99/mo)</sub> | ¥145<br><sub>官方 $19.99/月</sub> | **¥17** | — | ¥149.6 | 约省 88.3% | 199 家 / 1098 条 | [Google Gemini Pro比价 →](https://aipkgo.com/sku/gemini-pro) |
-| Google Gemini | **Google AI Ultra**<br><sub>Google AI Ultra ($249.99/mo)</sub> | ¥1800<br><sub>官方 $200~$249.99/月 20X 档</sub> | **¥736.45** | — | ¥1520.9 | 约省 59.1% | 175 家 / 945 条 | [Google AI Ultra比价 →](https://aipkgo.com/sku/gemini-ultra) |
-| xAI Grok & 音视频 | **xAI SuperGrok 月卡**<br><sub>SuperGrok ($30/mo)</sub> | ¥215<br><sub>官方 $30/月（含 Premium 4x）</sub> | **¥113.3** | — | ¥246.72 | 约省 47.3% | 192 家 / 881 条 | [xAI SuperGrok 月卡比价 →](https://aipkgo.com/sku/grok-super) |
+| Google Gemini | **Google Gemini Pro**<br><sub>Google AI Pro ($19.99/mo)</sub> | ¥145<br><sub>官方 $19.99/月</sub> | **¥17** | — | ¥149.35 | 约省 88.3% | 228 家 / 1262 条 | [Google Gemini Pro比价 →](https://aipkgo.com/sku/gemini-pro) |
+| Google Gemini | **Google AI Ultra**<br><sub>Google AI Ultra ($249.99/mo)</sub> | ¥1800<br><sub>官方 $200~$249.99/月 20X 档</sub> | **¥150** | — | ¥1518 | 约省 91.7% | 183 家 / 1076 条 | [Google AI Ultra比价 →](https://aipkgo.com/sku/gemini-ultra) |
+| xAI Grok & 音视频 | **xAI SuperGrok 月卡**<br><sub>SuperGrok ($30/mo)</sub> | ¥215<br><sub>官方 $30/月（含 Premium 4x）</sub> | **¥113.3** | — | ¥247.2 | 约省 47.3% | 198 家 / 936 条 | [xAI SuperGrok 月卡比价 →](https://aipkgo.com/sku/grok-super) |
 | xAI Grok & 音视频 | **xAI SuperGrok 季卡**<br><sub>SuperGrok (Quarterly)</sub> | ¥645<br><sub>Super Grok 季度订阅</sub> | **¥426.42** | — | ¥426.42 | 约省 33.9% | 1 家 / 1 条 | [xAI SuperGrok 季卡比价 →](https://aipkgo.com/sku/grok-super-quarter) |
-| xAI Grok & 音视频 | **xAI Grok Heavy 月卡**<br><sub>Grok Heavy ($300/mo)</sub> | ¥2160<br><sub>官方 $300/月（含 Ultra 50X）</sub> | **¥746.24** | — | ¥1547.58 | 约省 65.5% | 133 家 / 374 条 | [xAI Grok Heavy 月卡比价 →](https://aipkgo.com/sku/grok-heavy) |
+| xAI Grok & 音视频 | **xAI Grok Heavy 月卡**<br><sub>Grok Heavy ($300/mo)</sub> | ¥2160<br><sub>官方 $300/月（含 Ultra 50X）</sub> | **¥773.06** | — | ¥1552.21 | 约省 64.2% | 136 家 / 403 条 | [xAI Grok Heavy 月卡比价 →](https://aipkgo.com/sku/grok-heavy) |
 | xAI Grok & 音视频 | **Suno AI Pro**<br><sub>Suno Pro ($10/mo)</sub> | ¥72<br><sub>官方 $10/月 Pro 档</sub> | 暂无库存 | — | — | — | 0 家 | [Suno AI Pro比价 →](https://aipkgo.com/sku/suno) |
 
 > 💡 **为什么只看总表还不够？** 本仓库仅沉淀每日宏观聚合行情，不展示具体渠道名称与实时库存变化。需要查看**此刻哪家渠道有货、店铺 7 天抓通稳定率、质保条款筛选以及 3 家并排对比**，请点击上方任意规格链接或直接访问 [**AIPKGO 实时比价页**](https://aipkgo.com/)。
